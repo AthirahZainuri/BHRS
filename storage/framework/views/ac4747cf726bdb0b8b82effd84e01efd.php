@@ -1,0 +1,2 @@
+<img src="<?php echo e(asset('images/DSH logo internal.jpg')); ?>" alt="DSH Logo" <?php echo e($attributes); ?> />
+<?php /**PATH C:\laragon\www\FYP\resources\views/components/application-logo.blade.php ENDPATH**/ ?>
